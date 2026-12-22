@@ -63,6 +63,16 @@ The agent uses the `google-ads` Python client (35.0 or newer, Google Ads API v26
 
 **Agent:** Calls `find_wasted_spend()`, identifies search terms with zero conversions, calculates total waste, recommends negative keywords.
 
+## Use Buddy without any setup
+
+This project is open source and runs with your own Google Ads API credentials. If you would rather skip that, **[Buddy by Ahmeego](https://ahmeego.com)** is our hosted Google Ads agent:
+
+- **Inside Claude, Cursor or Gemini CLI:** add the connector `https://mcp.ahmeego.com/mcp` and sign in with Google ([setup guide](https://ahmeego.com/docs/mcp/))
+- **On the web:** [ahmeego.com](https://ahmeego.com)
+- **On your phone:** [iPhone and Android](https://ahmeego.com/apps/)
+
+Buddy reads Google Ads, Analytics and Search Console, and shows you every change before it is made.
+
 ## Architecture
 
 ```
